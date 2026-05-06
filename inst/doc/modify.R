@@ -62,9 +62,6 @@ cultivar_node$node$Command
     
 
 ## -----------------------------------------------------------------------------
-head(data.frame(model = available_models()))
-
-## -----------------------------------------------------------------------------
 wheat <- read_apsimx(system.file("extdata/wheat.apsimx", package = "rapsimng"))
 # Update cultivars
 df <- data.frame(name = rep("Hartog", 3),
