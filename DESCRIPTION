@@ -1,7 +1,7 @@
 Package: rapsimng
 Type: Package
 Title: APSIM Next Generation
-Version: 0.6.0
+Version: 0.6.1
 Authors@R: person("Bangyou", "Zheng", 
                email = "zheng.bangyou@gmail.com", 
                role = c("aut", "cre"))
@@ -18,10 +18,10 @@ Imports: jsonlite, tibble, magrittr, dplyr, purrr, rlang, DBI, RSQLite,
         tidyweather
 Suggests: testthat, knitr, rmarkdown, tidyverse, methods
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1
 NeedsCompilation: no
-Packaged: 2026-08-24 06:09:38 UTC; zhe00a
+Packaged: 2026-11-30 09:59:38 UTC; zhe00a
 Author: Bangyou Zheng [aut, cre]
 Maintainer: Bangyou Zheng <zheng.bangyou@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-08-24 06:30:02 UTC
+Date/Publication: 2026-11-30 10:30:07 UTC

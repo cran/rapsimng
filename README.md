@@ -22,7 +22,10 @@ For crop-specific functions and additional resources, please refer to:
 
 * [Wheat](https://wheat.rapsimng.bangyou.me/)
 * [Canola](https://canola.rapsimng.bangyou.me/)
-
+* [Lentil](https://lentil.rapsimng.bangyou.me/)
+* [Faba Bean](https://fababean.rapsimng.bangyou.me/)
+* [Chickpea](https://chickpea.rapsimng.bangyou.me/)
+* [Lupin](https://lupin.rapsimng.bangyou.me/)
 
 ## Installation
 

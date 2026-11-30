@@ -1,4 +1,4 @@
-509bf9de9a3dc91007a051aa8c0da4e2 *DESCRIPTION
+b979c5bf24332244e404bafb2e17cfd3 *DESCRIPTION
 9ffd49693580f9d8af954463ffe85d5e *LICENSE
 4269754af14682b157aedbc41ad8f1da *NAMESPACE
 0ed6d6be2fcdf1c5460daacb8559913a *R/apsimx_build.R
@@ -12,14 +12,14 @@ fdb6c71d304ff9bd7635aa2f034bccba *R/file.R
 3450a5ba359b34ece38fd5fe62ad3ae5 *R/models.R
 d2e87bdea53e91ce4b567fc280b10e2e *R/modify.R
 598299cf99216dd2acd3a3e464da3dd9 *R/program.R
-a1011aec6ddd0a51923e50378c31c24b *R/report.R
+ba810ffe0eafc7b5f6435a2c1561c3b0 *R/report.R
 55769488e1b8987a0e2e59016d372664 *R/run_models.R
 16de5925e06369efa8d84dfc90ac4191 *R/search.R
 2d40f85ca521a9dfed816914cf674a28 *R/simulations.R
 d4276154ac0dbee8f37efbdc9f146ef2 *R/soil.R
 58660872ed1646aedbe419ebaf8013c2 *R/split_apsimx.R
 ee39a6152f1f276a4530b84fc13e5e90 *R/utility.R
-c6e4623f028037c3feace5ff7f34d9db *README.md
+e39b8af8cd53e7435cc617dc2ba8bdce *README.md
 6bdce515d129d2516e5f98e4e716d7d8 *build/vignette.rds
 89e216f9df662113cfea23593281bfd0 *inst/doc/modify.R
 0a576c4d68ee3e208ddd99731ef8bc99 *inst/doc/modify.Rmd
@@ -68,6 +68,8 @@ af55e9b556a5aad0d7f1d9be0835e614 *man/write_apsimx.Rd
 a95a03c754eda04ce238c9e1c025c6a9 *tests/testthat/test-frost-heat-damage.R
 8361e068da11086d25b3c4305d1c1a3c *tests/testthat/test-log.R
 c4da1ddd53145b4ff18d313d0a028775 *tests/testthat/test-modify.R
+9e3cd08d85837b3d396c513be20e3e11 *tests/testthat/test-report-readonly.R
+8380cf9132e4cba0d4e1fa4e731156ad *tests/testthat/test-report.R
 4e134a8971d49319ae0aa900140fd939 *tests/testthat/test-search.R
 a14025698261bf0d7b8ee1661523a9b5 *tests/testthat/test-simulations.R
 870ba53d5c6c0b05b563ef20981bcefa *tests/testthat/test-soil.R
